@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(348%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(18%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EC%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#7b7114">
+<meta name="description" content="Cyber Shield Quest - 4-Level Security Game | deployed with HTMLaunch">
+<link rel="canonical" href="https://Macthesmalwa.github.io/cyber-shield-quest-4-level-security-game/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cyber Shield Quest - 4-Level Security Game">
+<meta property="og:title" content="Cyber Shield Quest - 4-Level Security Game">
+<meta property="og:description" content="Cyber Shield Quest - 4-Level Security Game | deployed with HTMLaunch">
+<meta property="og:url" content="https://Macthesmalwa.github.io/cyber-shield-quest-4-level-security-game/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fcyber-shield-quest-4-level-security-game%2F?w=1200&h=630">
+<meta property="og:image:alt" content="Cyber Shield Quest - 4-Level Security Game">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cyber Shield Quest - 4-Level Security Game">
+<meta name="twitter:description" content="Cyber Shield Quest - 4-Level Security Game | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fcyber-shield-quest-4-level-security-game%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="Cyber Shield Quest - 4-Level Security Game">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Shield Quest - 4-Level Security Game</title>
+  <style>
+    :root {
+      --bg1: #1e1b4b;
+      --bg2: #311042;
+      --bg3: #0f172a;
+      --card: rgba(255, 255, 255, 0.1);
+      --card-solid: #1e293b;
+      --text: #ffffff;
+      --muted: #cbd5e1;
+      --pink: #ff4ecd;
+      --cyan: #00f5d4;
+      --yellow: #fee440;
+      --orange: #ff9f1c;
+      --green: #00e676;
+      --red: #ff3b5c;
+      --purple: #9b5de5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3));
+      background-size: 300% 300%;
+      animation: bgShift 14s ease infinite;
+      color: var(--text);
+      min-height: 100vh;
+      padding: 18px 14px 48px;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(255, 255, 255, 0.16);
+      border-radius: 20px;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--pink), var(--orange));
+      display: grid;
+      place-items: center;
+      font-size: 1.45rem;
+      box-shadow: 0 6px 16px rgba(255, 78, 205, 0.4);
+    }
+
+    .brand h1 {
+      font-size: 1.2rem;
+      background: linear-gradient(90deg, var(--cyan), var(--yellow), var(--pink));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 900;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-size: 0.76rem;
+    }
+
+    .hud-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .pill {
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.86rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .pill.score { color: var(--yellow); }
+    .pill.streak { color: var(--orange); }
+    .pill.level { color: var(--cyan); }
+
+    .toggle-btn {
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .toggle-btn:hover {
+      transform: scale(1.04);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .level-map {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .lvl-node {
+      background: rgba(15, 23, 42, 0.72);
+      border: 2px solid rgba(255, 255, 255, 0.14);
+      border-radius: 16px;
+      padding: 10px 12px;
+      text-align: center;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lvl-node.active {
+      border-color: var(--cyan);
+      box-shadow: 0 0 22px rgba(0, 245, 212, 0.32);
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, rgba(0, 245, 212, 0.18), rgba(155, 93, 229, 0.22));
+    }
+
+    .lvl-node.done {
+      border-color: var(--green);
+      background: rgba(0, 230, 118, 0.15);
+    }
+
+    .lvl-node .num {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .lvl-node .name {
+      font-size: 0.92rem;
+      font-weight: 800;
+      margin-top: 2px;
+    }
+
+    .game-card {
+      background: rgba(15, 23, 42, 0.84);
+      backdrop-filter: blur(14px);
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      animation: popIn 0.35s ease;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .progress-wrap {
+      width: 100%;
+      height: 12px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--cyan), var(--pink), var(--yellow));
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .q-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, var(--purple), var(--pink));
+      color: #fff;
+    }
+
+    .q-counter {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .question-text {
+      font-size: 1.38rem;
+      font-weight: 800;
+      line-height: 1.45;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+
+    .opt-btn {
+      appearance: none;
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      border-radius: 16px;
+      padding: 15px 16px;
+      text-align: left;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .opt-btn:nth-child(1) { background: linear-gradient(135deg, rgba(59, 130, 246, 0.35), rgba(37, 99, 235, 0.2)); }
+    .opt-btn:nth-child(2) { background: linear-gradient(135deg, rgba(168, 85, 247, 0.35), rgba(126, 34, 206, 0.2)); }
+    .opt-btn:nth-child(3) { background: linear-gradient(135deg, rgba(236, 72, 153, 0.35), rgba(190, 24, 93, 0.2)); }
+    .opt-btn:nth-child(4) { background: linear-gradient(135deg, rgba(245, 158, 11, 0.35), rgba(180, 83, 9, 0.2)); }
+
+    .opt-btn:hover:not(:disabled) {
+      transform: translateY(-3px) scale(1.01);
+      border-color: var(--yellow);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.16);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .opt-btn.correct {
+      background: linear-gradient(135deg, #059669, #10b981) !important;
+      border-color: #a7f3d0 !important;
+      box-shadow: 0 0 24px rgba(16, 185, 129, 0.55);
+    }
+
+    .opt-btn.wrong {
+      background: linear-gradient(135deg, #be123c, #f43f5e) !important;
+      border-color: #fecdd3 !important;
+      animation: shake 0.35s ease;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+    }
+
+    .tf-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .tf-btn {
+      padding: 20px;
+      border-radius: 18px;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: #fff;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .tf-btn.true-btn {
+      background: linear-gradient(135deg, #0284c7, #06b6d4);
+    }
+
+    .tf-btn.false-btn {
+      background: linear-gradient(135deg, #c026d3, #ec4899);
+    }
+
+    .tf-btn:hover:not(:disabled) {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .tf-btn.correct {
+      background: linear-gradient(135deg, #059669, #10b981) !important;
+      border-color: #a7f3d0 !important;
+    }
+
+    .tf-btn.wrong {
+      background: linear-gradient(135deg, #be123c, #f43f5e) !important;
+      border-color: #fecdd3 !important;
+    }
+
+    .fill-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .fill-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      border: 2px solid var(--cyan);
+      background: rgba(15, 23, 42, 0.9);
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 700;
+      outline: none;
+    }
+
+    .fill-input:focus {
+      box-shadow: 0 0 18px rgba(0, 245, 212, 0.35);
+    }
+
+    .action-btn {
+      appearance: none;
+      border: none;
+      border-radius: 14px;
+      padding: 14px 24px;
+      font-size: 1.02rem;
+      font-weight: 900;
+      cursor: pointer;
+      background: linear-gradient(90deg, var(--yellow), var(--orange));
+      color: #1e1b4b;
+      box-shadow: 0 8px 20px rgba(255, 159, 28, 0.35);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .action-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .action-btn.next {
+      background: linear-gradient(90deg, var(--cyan), #38bdf8);
+      color: #082f49;
+      box-shadow: 0 8px 20px rgba(0, 245, 212, 0.35);
+    }
+
+    .feedback-banner {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .feedback-banner.show {
+      display: flex;
+      animation: popIn 0.25s ease;
+    }
+
+    .feedback-banner.ok {
+      background: rgba(16, 185, 129, 0.2);
+      border: 2px solid #34d399;
+    }
+
+    .feedback-banner.bad {
+      background: rgba(244, 63, 94, 0.2);
+      border: 2px solid #fb7185;
+    }
+
+    .compliment-title {
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: var(--yellow);
+      margin-bottom: 3px;
+    }
+
+    .feedback-banner.bad .compliment-title {
+      color: #fda4af;
+    }
+
+    .feedback-desc {
+      font-size: 0.94rem;
+      color: #f1f5f9;
+    }
+
+    .center-screen {
+      text-align: center;
+      padding: 16px 8px;
+    }
+
+    .hero-emoji {
+      font-size: 4rem;
+      margin-bottom: 10px;
+      display: inline-block;
+      animation: bounce 1.6s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .center-screen h2 {
+      font-size: 1.9rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, var(--yellow), var(--pink), var(--cyan));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .center-screen p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 20px;
+      font-size: 1.02rem;
+    }
+
+    .level-cards-preview {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin: 20px 0 26px;
+      text-align: left;
+    }
+
+    .preview-box {
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .preview-box strong {
+      display: block;
+      color: var(--cyan);
+      margin-bottom: 4px;
+    }
+
+    .preview-box span {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .summary-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin: 20px 0 24px;
+    }
+
+    .stat-tile {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 14px;
+    }
+
+    .stat-tile .big {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--yellow);
+    }
+
+    .stat-tile .lbl {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 99;
+    }
+
+    @media (max-width: 640px) {
+      .level-map {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .tf-grid {
+        grid-template-columns: 1fr;
+      }
+      .question-text {
+        font-size: 1.18rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="confettiCanvas"></canvas>
+
+  <div class="container">
+    <div class="hud">
+      <div class="brand">
+        <div class="brand-badge">🛡️</div>
+        <div>
+          <h1>CYBER SHIELD QUEST</h1>
+          <small>Chapter 1: Firewalls &amp; Online Security</small>
+        </div>
+      </div>
+      <div class="hud-pills">
+        <div class="pill level" id="hudLevel">Level 1 / 4</div>
+        <div class="pill score" id="hudScore">⭐ 0 pts</div>
+        <div class="pill streak" id="hudStreak">🔥 0</div>
+        <button class="toggle-btn" id="sfxToggle" type="button">🔊 SFX: ON</button>
+        <button class="toggle-btn" id="voiceToggle" type="button">🗣️ Voice: ON</button>
+      </div>
+    </div>
+
+    <div class="level-map" id="levelMap">
+      <div class="lvl-node" id="node-0">
+        <div class="num">Level 1</div>
+        <div class="name">🧱 Firewall Cadet</div>
+      </div>
+      <div class="lvl-node" id="node-1">
+        <div class="num">Level 2</div>
+        <div class="name">🔐 Cyber Guardian</div>
+      </div>
+      <div class="lvl-node" id="node-2">
+        <div class="num">Level 3</div>
+        <div class="name">⚡ Truth Scanner</div>
+      </div>
+      <div class="lvl-node" id="node-3">
+        <div class="num">Level 4</div>
+        <div class="name">🏆 Code Master</div>
+      </div>
+    </div>
+
+    <main class="game-card" id="screen"></main>
+  </div>
+
+  <script>
+    const levels = [
+      {
+        title: "Level 1: Firewall Cadet",
+        badge: "Multiple Choice • Basics",
+        icon: "🧱",
+        desc: "Master the fundamentals of firewalls, unauthorized access, and safe networks!",
+        questions: [
+          { type: "mcq", q: "A firewall is a:", options: ["Security system", "Game", "Printer", "Keyboard"], ans: "Security system", tip: "A firewall acts like a digital guard protecting your network." },
+          { type: "mcq", q: "A firewall monitors information entering and leaving a:", options: ["Computer or network", "Book", "Screen only", "Printer"], ans: "Computer or network", tip: "Firewalls inspect incoming and outgoing network traffic." },
+          { type: "mcq", q: "A firewall helps block:", options: ["Suspicious traffic", "Good passwords", "School files", "Images"], ans: "Suspicious traffic", tip: "Suspicious traffic is stopped before it can cause harm." },
+          { type: "mcq", q: "Unauthorized access means access by:", options: ["People without permission", "Authorized users", "Teachers only", "Administrators"], ans: "People without permission", tip: "Only people with permission should access private systems." },
+          { type: "mcq", q: "Encryption changes readable information into:", options: ["Coded data", "Images", "Paper", "Sound"], ans: "Coded data", tip: "Encryption scrambles readable data into secret coded text." },
+          { type: "mcq", q: "Encryption protects data from:", options: ["Unauthorized users", "Authorized users", "Computers", "Keyboards"], ans: "Unauthorized users", tip: "Without the key, unauthorized users cannot read encrypted data." },
+          { type: "mcq", q: "A public Wi-Fi network may be:", options: ["Insecure", "Always private", "Always encrypted", "Offline"], ans: "Insecure", tip: "Open public Wi-Fi networks can expose your data to snooping." },
+          { type: "mcq", q: "A secure connection helps protect:", options: ["Data", "Furniture", "Paper", "Screens"], ans: "Data", tip: "Secure connections keep your personal data safe in transit." },
+          { type: "mcq", q: "Students should use passwords that are:", options: ["Strong", "Very simple", "Shared", "Their first name only"], ans: "Strong", tip: "Strong passwords keep hackers locked out." },
+          { type: "mcq", q: "Students should avoid suspicious:", options: ["Links and messages", "Books", "Teachers", "Files they created"], ans: "Links and messages", tip: "Suspicious links and messages can lead to scams or viruses." }
+        ]
+      },
+      {
+        title: "Level 2: Cyber Guardian",
+        badge: "Multiple Choice • Defense",
+        icon: "🔐",
+        desc: "Level up your cyber defense skills against malware, phishing, and risky habits!",
+        questions: [
+          { type: "mcq", q: "Students should connect to:", options: ["Trusted Wi-Fi networks", "Any unknown network", "Every public network", "No networks"], ans: "Trusted Wi-Fi networks", tip: "Trusted Wi-Fi networks are much safer than unknown hotspots." },
+          { type: "mcq", q: "Devices should be:", options: ["Updated regularly", "Never updated", "Deleted", "Shared publicly"], ans: "Updated regularly", tip: "Updates fix security holes and keep devices protected." },
+          { type: "mcq", q: "Passwords should be:", options: ["Private", "Shared with friends", "Posted online", "Very short"], ans: "Private", tip: "Never share your passwords with anyone." },
+          { type: "mcq", q: "On a shared device, you should:", options: ["Log out after use", "Leave your account open", "Share your password", "Disable security"], ans: "Log out after use", tip: "Logging out protects your account from the next user." },
+          { type: "mcq", q: "Malware is:", options: ["Harmful software", "Safe software", "A password", "A firewall"], ans: "Harmful software", tip: "Malware is malicious software designed to harm devices or steal data." },
+          { type: "mcq", q: "Phishing often uses fake messages to:", options: ["Steal information", "Improve security", "Update software", "Create backups"], ans: "Steal information", tip: "Phishing tricks users into giving away passwords or private info." },
+          { type: "mcq", q: "Combined protection means using:", options: ["More than one security tool", "No security tools", "Only one password", "One website"], ans: "More than one security tool", tip: "Using multiple security layers gives stronger protection." },
+          { type: "mcq", q: "Encryption can be used in:", options: ["Online banking", "Messaging", "Shopping websites", "All of the above"], ans: "All of the above", tip: "Banking, messaging, and shopping apps all rely on encryption." },
+          { type: "mcq", q: "Cybersecurity helps protect personal:", options: ["Information", "Furniture", "Food", "Clothes"], ans: "Information", tip: "Cybersecurity safeguards your personal digital information." },
+          { type: "mcq", q: "Safe online behavior improves:", options: ["Privacy and security", "Screen size", "Keyboard speed", "Printer quality"], ans: "Privacy and security", tip: "Smart habits protect both your privacy and security." }
+        ]
+      },
+      {
+        title: "Level 3: Truth Scanner",
+        badge: "True or False • Rapid Scan",
+        icon: "⚡",
+        desc: "Scan each security statement and decide if it is True or False!",
+        questions: [
+          { type: "tf", q: "A firewall can block suspicious traffic.", ans: "True", tip: "True! Firewalls filter out suspicious traffic." },
+          { type: "tf", q: "Encryption makes data easier for unauthorized users to read.", ans: "False", tip: "False! Encryption turns data into coded form so unauthorized users cannot read it." },
+          { type: "tf", q: "Public Wi-Fi may have security risks.", ans: "True", tip: "True! Public Wi-Fi networks can be unencrypted or monitored." },
+          { type: "tf", q: "Strong passwords improve online security.", ans: "True", tip: "True! Strong passwords protect accounts from guessing attacks." },
+          { type: "tf", q: "Students should click every suspicious link.", ans: "False", tip: "False! Never click suspicious links." },
+          { type: "tf", q: "Devices should be updated regularly.", ans: "True", tip: "True! Regular updates patch security vulnerabilities." },
+          { type: "tf", q: "Passwords should be shared with friends.", ans: "False", tip: "False! Passwords must stay private." },
+          { type: "tf", q: "Students should log out after using shared devices.", ans: "True", tip: "True! Always log out when finished on a shared device." },
+          { type: "tf", q: "Malware is harmful software.", ans: "True", tip: "True! Malware harms computers and steals data." },
+          { type: "tf", q: "Phishing messages may try to steal information.", ans: "True", tip: "True! Phishing uses fake messages to steal personal details." }
+        ]
+      },
+      {
+        title: "Level 4: Code Master",
+        badge: "Fill in the Blanks • Boss Stage",
+        icon: "🏆",
+        desc: "Complete each security sentence with the exact missing keyword to win the crown!",
+        questions: [
+          { type: "fill", q: "A __________ monitors and filters network traffic.", ans: "firewall", accepted: ["firewall"], tip: "The correct word is firewall." },
+          { type: "fill", q: "__________ changes readable information into coded data.", ans: "encryption", accepted: ["encryption"], tip: "The correct word is encryption." },
+          { type: "fill", q: "Harmful software is called __________.", ans: "malware", accepted: ["malware"], tip: "The correct word is malware." },
+          { type: "fill", q: "Fake messages designed to steal information are called __________.", ans: "phishing", accepted: ["phishing"], tip: "The correct word is phishing." },
+          { type: "fill", q: "Students should use strong __________.", ans: "passwords", accepted: ["passwords", "password"], tip: "The correct word is passwords." },
+          { type: "fill", q: "Students should connect to trusted __________ networks.", ans: "Wi-Fi", accepted: ["wi-fi", "wifi", "wi fi"], tip: "The correct word is Wi-Fi." },
+          { type: "fill", q: "Students should avoid suspicious links and __________.", ans: "messages", accepted: ["messages", "message"], tip: "The correct word is messages." },
+          { type: "fill", q: "Devices should be regularly __________.", ans: "updated", accepted: ["updated", "update"], tip: "The correct word is updated." },
+          { type: "fill", q: "Students should __________ out after using a shared device.", ans: "log", accepted: ["log", "logged"], tip: "The correct word is log." },
+          { type: "fill", q: "Encryption helps protect personal __________.", ans: "information", accepted: ["information", "data"], tip: "The correct word is information." }
+        ]
+      }
+    ];
+
+    const compliments = [
+      "Awesome job! You are a cyber hero!",
+      "Brilliant! Your security shield is unstoppable!",
+      "Superb! That was lightning fast and accurate!",
+      "Fantastic work! Hackers stand no chance!",
+      "Amazing! You nailed it!",
+      "Outstanding! Keep that streak alive!",
+      "Way to go, Cyber Champion!",
+      "Spot on! You're mastering online security!"
+    ];
+
+    const encouragements = [
+      "Nice try! Keep going, you've got this!",
+      "Almost! Learn that tip and crush the next one!",
+      "Don't worry, every cyber hero learns from practice!"
+    ];
+
+    let state = {
+      levelIdx: 0,
+      qIdx: 0,
+      score: 0,
+      streak: 0,
+      bestStreak: 0,
+      correctCount: 0,
+      sfxOn: true,
+      voiceOn: true,
+      answered: false
+    };
+
+    let audioCtx = null;
+
+    function ensureAudio() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+    }
+
+    function playTone(freq, duration, type = "sine", delay = 0, gainVal = 0.16) {
+      if (!state.sfxOn) return;
+      ensureAudio();
+      if (!audioCtx) return;
+
+      const now = audioCtx.currentTime + delay;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(gainVal, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + duration + 0.02);
+    }
+
+    function playCorrectSfx() {
+      playTone(523.25, 0.14, "triangle", 0, 0.18);
+      playTone(659.25, 0.14, "triangle", 0.09, 0.18);
+      playTone(783.99, 0.24, "triangle", 0.18, 0.22);
+    }
+
+    function playWrongSfx() {
+      playTone(240, 0.18, "sawtooth", 0, 0.13);
+      playTone(185, 0.28, "sawtooth", 0.14, 0.13);
+    }
+
+    function playLevelUpSfx() {
+      const notes = [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((n, idx) => playTone(n, 0.2, "triangle", idx * 0.1, 0.2));
+    }
+
+    function playClickSfx() {
+      playTone(440, 0.06, "sine", 0, 0.08);
+    }
+
+    function speak(text) {
+      if (!state.voiceOn || !("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.rate = 1.05;
+      utter.pitch = 1.15;
+      utter.volume = 1;
+      const voices = window.speechSynthesis.getVoices();
+      const preferred = voices.find(v => /en/i.test(v.lang) && /(Google|Samantha|Microsoft|Natural|Female)/i.test(v.name));
+      if (preferred) utter.voice = preferred;
+      window.speechSynthesis.speak(utter);
+    }
+
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+
+    // Confetti engine
+    const canvas = document.getElementById("confettiCanvas");
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    function burstConfetti(count = 45) {
+      const colors = ["#ff4ecd", "#00f5d4", "#fee440", "#ff9f1c", "#00e676", "#9b5de5"];
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: canvas.width * (0.25 + Math.random() * 0.5),
+          y: canvas.height * 0.35,
+          vx: (Math.random() - 0.5) * 12,
+          vy: (Math.random() - 0.8) * 12,
+          size: 6 + Math.random() * 6,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          life: 65 + Math.random() * 25
+        });
+      }
+    }
+
+    function animateConfetti() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles = particles.filter(p => p.life > 0);
+      particles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.32;
+        p.life--;
+        ctx.fillStyle = p.color;
+        ctx.fillRect(p.x, p.y, p.size, p.size * 0.65);
+      });
+      requestAnimationFrame(animateConfetti);
+    }
+    animateConfetti();
+
+    function updateHud() {
+      document.getElementById("hudLevel").textContent = `Level ${state.levelIdx + 1} / 4`;
+      document.getElementById("hudScore").textContent = `⭐ ${state.score} pts`;
+      document.getElementById("hudStreak").textContent = `🔥 ${state.streak}`;
+
+      for (let i = 0; i < 4; i++) {
+        const node = document.getElementById(`node-${i}`);
+        node.classList.remove("active", "done");
+        if (i < state.levelIdx) node.classList.add("done");
+        if (i === state.levelIdx) node.classList.add("active");
+      }
+    }
+
+    document.getElementById("sfxToggle").addEventListener("click", function () {
+      state.sfxOn = !state.sfxOn;
+      this.textContent = state.sfxOn ? "🔊 SFX: ON" : "🔇 SFX: OFF";
+      if (state.sfxOn) playClickSfx();
+    });
+
+    document.getElementById("voiceToggle").addEventListener("click", function () {
+      state.voiceOn = !state.voiceOn;
+      this.textContent = state.voiceOn ? "🗣️ Voice: ON" : "🤐 Voice: OFF";
+      if (state.voiceOn) speak("Voice compliments enabled!");
+    });
+
+    const screen = document.getElementById("screen");
+
+    function renderStartScreen() {
+      updateHud();
+      screen.innerHTML = `
+        <div class="center-screen">
+          <div class="hero-emoji">🚀</div>
+          <h2>Welcome to Cyber Shield Quest!</h2>
+          <p>Defend your digital world across <strong>4 exciting levels</strong> and all <strong>40 security challenges</strong>. Earn bonus streak points, hear sound effects, and unlock voice compliments!</p>
+          <div class="level-cards-preview">
+            <div class="preview-box"><strong>🧱 Level 1: Firewall Cadet</strong><span>10 Multiple Choice Basics</span></div>
+            <div class="preview-box"><strong>🔐 Level 2: Cyber Guardian</strong><span>10 Multiple Choice Defense</span></div>
+            <div class="preview-box"><strong>⚡ Level 3: Truth Scanner</strong><span>10 True or False Challenges</span></div>
+            <div class="preview-box"><strong>🏆 Level 4: Code Master</strong><span>10 Fill-in-the-Blank Bosses</span></div>
+          </div>
+          <button class="action-btn" id="startGameBtn" type="button">Start Level 1 🎮</button>
+        </div>
+      `;
+
+      document.getElementById("startGameBtn").addEventListener("click", () => {
+        ensureAudio();
+        playLevelUpSfx();
+        speak("Welcome to Cyber Shield Quest! Let's begin Level 1!");
+        renderLevelIntro(0);
+      });
+    }
+
+    function renderLevelIntro(lvlIndex) {
+      state.levelIdx = lvlIndex;
+      state.qIdx = 0;
+      updateHud();
+      const lvl = levels[lvlIndex];
+
+      screen.innerHTML = `
+        <div class="center-screen">
+          <div class="hero-emoji">${lvl.icon}</div>
+          <h2>${lvl.title}</h2>
+          <p>${lvl.desc}</p>
+          <button class="action-btn" id="beginLevelBtn" type="button">Play ${lvl.title} ⚡</button>
+        </div>
+      `;
+
+      document.getElementById("beginLevelBtn").addEventListener("click", () => {
+        playClickSfx();
+        renderQuestion();
+      });
+    }
+
+    function renderQuestion() {
+      state.answered = false;
+      updateHud();
+
+      const lvl = levels[state.levelIdx];
+      const item = lvl.questions[state.qIdx];
+      const globalNum = state.levelIdx * 10 + state.qIdx + 1;
+      const pct = ((state.qIdx) / lvl.questions.length) * 100;
+
+      let answerArea = "";
+
+      if (item.type === "mcq") {
+        const letters = ["A", "B", "C", "D"];
+        answerArea = `
+          <div class="options-grid">
+            ${item.options.map((opt, idx) => `
+              <button type="button" class="opt-btn" data-val="${opt.replace(/"/g, "&quot;")}">
+                <span class="opt-badge">${letters[idx]}</span>
+                <span>${opt}</span>
+              </button>
+            `).join("")}
+          </div>
+        `;
+      } else if (item.type === "tf") {
+        answerArea = `
+          <div class="tf-grid">
+            <button type="button" class="tf-btn true-btn" data-val="True">✅ TRUE</button>
+            <button type="button" class="tf-btn false-btn" data-val="False">❌ FALSE</button>
+          </div>
+        `;
+      } else {
+        answerArea = `
+          <form class="fill-box" id="fillForm">
+            <input type="text" class="fill-input" id="fillInput" placeholder="Type the missing word..." autocomplete="off" required />
+            <button type="submit" class="action-btn">Check Answer ✨</button>
+          </form>
+        `;
+      }
+
+      screen.innerHTML = `
+        <div class="progress-wrap">
+          <div class="progress-bar" style="width: ${pct}%"></div>
+        </div>
+        <div class="q-meta">
+          <span class="tag">${lvl.badge}</span>
+          <span class="q-counter">Question ${state.qIdx + 1} of 10 (Overall #${globalNum}/40)</span>
+        </div>
+        <div class="question-text">${globalNum}. ${item.q}</div>
+        ${answerArea}
+        <div class="feedback-banner" id="fbBanner">
+          <div>
+            <div class="compliment-title" id="fbTitle"></div>
+            <div class="feedback-desc" id="fbDesc"></div>
+          </div>
+          <button type="button" class="action-btn next" id="nextBtn">Next ➡️</button>
+        </div>
+      `;
+
+      if (item.type === "mcq") {
+        document.querySelectorAll(".opt-btn").forEach(btn => {
+          btn.addEventListener("click", () => handleChoice(btn.dataset.val, btn));
+        });
+      } else if (item.type === "tf") {
+        document.querySelectorAll(".tf-btn").forEach(btn => {
+          btn.addEventListener("click", () => handleChoice(btn.dataset.val, btn));
+        });
+      } else {
+        const input = document.getElementById("fillInput");
+        input.focus();
+        document.getElementById("fillForm").addEventListener("submit", e => {
+          e.preventDefault();
+          handleFill(input.value);
+        });
+      }
+
+      document.getElementById("nextBtn").addEventListener("click", () => {
+        playClickSfx();
+        advance();
+      });
+    }
+
+    function handleChoice(selected, clickedBtn) {
+      if (state.answered) return;
+      state.answered = true;
+
+      const item = levels[state.levelIdx].questions[state.qIdx];
+      const isCorrect = selected === item.ans;
+
+      document.querySelectorAll(".opt-btn, .tf-btn").forEach(b => {
+        b.disabled = true;
+        if (b.dataset.val === item.ans) b.classList.add("correct");
+      });
+
+      if (!isCorrect) clickedBtn.classList.add("wrong");
+      finalizeAnswer(isCorrect, item);
+    }
+
+    function handleFill(rawVal) {
+      if (state.answered) return;
+      const cleaned = rawVal.trim().toLowerCase().replace(/\s+/g, " ");
+      if (!cleaned) return;
+
+      state.answered = true;
+      const item = levels[state.levelIdx].questions[state.qIdx];
+      const input = document.getElementById("fillInput");
+      input.disabled = true;
+
+      const isCorrect = item.accepted.some(acc => acc.toLowerCase() === cleaned);
+      input.style.borderColor = isCorrect ? "#00e676" : "#ff3b5c";
+      finalizeAnswer(isCorrect, item);
+    }
+
+    function finalizeAnswer(isCorrect, item) {
+      const banner = document.getElementById("fbBanner");
+      const title = document.getElementById("fbTitle");
+      const desc = document.getElementById("fbDesc");
+
+      if (isCorrect) {
+        state.streak++;
+        if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+        state.correctCount++;
+        const bonus = Math.min(state.streak * 2, 10);
+        state.score += 10 + bonus;
+
+        playCorrectSfx();
+        burstConfetti(state.streak >= 3 ? 65 : 35);
+
+        const praise = compliments[Math.floor(Math.random() * compliments.length)];
+        title.textContent = `🎉 ${praise} (+${10 + bonus} pts)`;
+        desc.textContent = item.tip;
+        banner.className = "feedback-banner ok show";
+        speak(praise);
+      } else {
+        state.streak = 0;
+        playWrongSfx();
+
+        const cheer = encouragements[Math.floor(Math.random() * encouragements.length)];
+        title.textContent = `💡 ${cheer}`;
+        desc.textContent = `Correct Answer: ${item.ans}. ${item.tip}`;
+        banner.className = "feedback-banner bad show";
+        speak(cheer);
+      }
+
+      updateHud();
+    }
+
+    function advance() {
+      const lvl = levels[state.levelIdx];
+      if (state.qIdx + 1 < lvl.questions.length) {
+        state.qIdx++;
+        renderQuestion();
+      } else if (state.levelIdx + 1 < levels.length) {
+        playLevelUpSfx();
+        burstConfetti(80);
+        const nextLvl = state.levelIdx + 1;
+        speak(`Level ${state.levelIdx + 1} complete! Get ready for Level ${nextLvl + 1}!`);
+        renderLevelComplete(nextLvl);
+      } else {
+        playLevelUpSfx();
+        burstConfetti(140);
+        speak("Congratulations! You conquered all four levels of Cyber Shield Quest!");
+        renderVictory();
+      }
+    }
+
+    function renderLevelComplete(nextLvl) {
+      document.getElementById(`node-${state.levelIdx}`).classList.add("done");
+      const finishedTitle = levels[state.levelIdx].title;
+
+      screen.innerHTML = `
+        <div class="center-screen">
+          <div class="hero-emoji">🌟</div>
+          <h2>${finishedTitle} Cleared!</h2>
+          <p>Incredible progress! Your current score is <strong>${state.score} points</strong>. Ready for the next stage?</p>
+          <button class="action-btn" id="toNextLvlBtn" type="button">Enter Level ${nextLvl + 1} 🚀</button>
+        </div>
+      `;
+
+      document.getElementById("toNextLvlBtn").addEventListener("click", () => {
+        playClickSfx();
+        renderLevelIntro(nextLvl);
+      });
+    }
+
+    function renderVictory() {
+      for (let i = 0; i < 4; i++) {
+        const n = document.getElementById(`node-${i}`);
+        n.classList.remove("active");
+        n.classList.add("done");
+      }
+
+      const accuracy = Math.round((state.correctCount / 40) * 100);
+      let rank = "Cyber Cadet";
+      if (accuracy >= 90) rank = "Grand Cyber Legend 👑";
+      else if (accuracy >= 75) rank = "Elite Security Guardian 🛡️";
+      else if (accuracy >= 60) rank = "Firewall Defender ⚡";
+
+      screen.innerHTML = `
+        <div class="center-screen">
+          <div class="hero-emoji">🏆</div>
+          <h2>Quest Complete: ${rank}</h2>
+          <p>You completed all 4 levels of Chapter 1: Understanding Firewalls &amp; Online Security!</p>
+          <div class="summary-stats">
+            <div class="stat-tile">
+              <div class="big">${state.score}</div>
+              <div class="lbl">Total Points</div>
+            </div>
+            <div class="stat-tile">
+              <div class="big">${state.correctCount} / 40</div>
+              <div class="lbl">Correct Answers</div>
+            </div>
+            <div class="stat-tile">
+              <div class="big">${accuracy}%</div>
+              <div class="lbl">Accuracy</div>
+            </div>
+            <div class="stat-tile">
+              <div class="big">🔥 ${state.bestStreak}</div>
+              <div class="lbl">Best Streak</div>
+            </div>
+          </div>
+          <button class="action-btn" id="playAgainBtn" type="button">Play Again 🔄</button>
+        </div>
+      `;
+
+      document.getElementById("playAgainBtn").addEventListener("click", () => {
+        state = {
+          levelIdx: 0,
+          qIdx: 0,
+          score: 0,
+          streak: 0,
+          bestStreak: 0,
+          correctCount: 0,
+          sfxOn: state.sfxOn,
+          voiceOn: state.voiceOn,
+          answered: false
+        };
+        playClickSfx();
+        renderStartScreen();
+      });
+    }
+
+    renderStartScreen();
+  </script>
+</body>
+</html>
+
